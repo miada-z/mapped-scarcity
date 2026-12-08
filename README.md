@@ -890,8 +890,6 @@
       <h4>Contact Details</h4>
       <ul>
         <li><a href="https://www.facebook.com/profile.php?id=61592471144754" target="_blank" rel="noopener">8-1 Passionate</a></li>
-      </ul>
-    </div>
 
 
     <div>
@@ -899,8 +897,6 @@
       <ul>
         <li><a href="https://www.facebook.com/profile.php?id=61592471144754" target="_blank" rel="noopener">Facebook - 8-1 Passionate</a></li>
         <li><a href="https://www.tiktok.com/@8_1apec?_r=1&_t=ZS-9AUrAhi0n3t" target="_blank" rel="noopener">TikTok - 8-1 Passionate</a></li>
-      </ul>
-    </div>
 
 
   </div>
