@@ -868,39 +868,37 @@
   </aside>
 </div>
 
-
 <!-- ================= FOOTER ================= -->
 <footer>
   <div class="foot-grid">
 
-
     <div>
       <h4>Group Information</h4>
       <ul>
-        <li> Group 3 </li>
-        <li>Cassandra Dela Rosa &amp; Megumi Zafra
-        <li>Mateo Macariola &amp; Raijin Sales
-        <li>Julius Vicente &amp; Stephon Santos
+        <li>Group 3</li>
+        <li>Cassandra Dela Rosa &amp; Megumi Zafra</li>
+        <li>Mateo Macariola &amp; Raijin Sales</li>
+        <li>Julius Vicente &amp; Stephon Santos</li>
         <li>Project: Resource Deprivation in AFA</li>
       </ul>
     </div>
-
 
     <div>
       <h4>Contact Details</h4>
       <ul>
         <li><a href="https://www.facebook.com/profile.php?id=61592471144754" target="_blank" rel="noopener">8-1 Passionate</a></li>
-
+      </ul>
+    </div>
 
     <div>
       <h4>Social Media</h4>
       <ul>
         <li><a href="https://www.facebook.com/profile.php?id=61592471144754" target="_blank" rel="noopener">Facebook - 8-1 Passionate</a></li>
         <li><a href="https://www.tiktok.com/@8_1apec?_r=1&_t=ZS-9AUrAhi0n3t" target="_blank" rel="noopener">TikTok - 8-1 Passionate</a></li>
-
+      </ul>
+    </div>
 
   </div>
-
 
   <div class="foot-bottom">
     &copy; 2026 Mapped Scarcity — Group Research Project. All rights reserved.
@@ -920,33 +918,29 @@
   });
 
   const quiz = document.getElementById('knowledge-quiz');
-  quiz.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const answers = {
-      q1: 'b', q2: 'a', q3: 'b', q4: 'a', q5: 'b',
-      q6: 'true', q7: 'false', q8: 'true'
-    };
-    const formData = new FormData(quiz);
-    const score = Object.entries(answers).reduce((total, [question, answer]) => {
-      return total + (formData.get(question) === answer ? 1 : 0);
-    }, 0);
-    const result = document.getElementById('quiz-result');
-    let message = 'Keep exploring—every new thing you learn can help make a difference.';
-    if (score >= 7) {
-      message = 'Excellent work! You understand how resource access and healthy ecosystems are connected.';
-    } else if (score >= 4) {
-      message = 'Nice effort! Review the sections and activities to build on what you know.';
-    }
-    result.textContent = `Your score: ${score} out of 8. ${message}`;
-    result.hidden = false;
-  });
+  if (quiz) {
+    quiz.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const answers = {
+        q1: 'b', q2: 'a', q3: 'b', q4: 'a', q5: 'b',
+        q6: 'true', q7: 'false', q8: 'true'
+      };
+      const formData = new FormData(quiz);
+      const score = Object.entries(answers).reduce((total, [question, answer]) => {
+        return total + (formData.get(question) === answer ? 1 : 0);
+      }, 0);
+      const result = document.getElementById('quiz-result');
+      let message = 'Keep exploring—every new thing you learn can help make a difference.';
+      if (score >= 7) {
+        message = 'Excellent work! You understand how resource access and healthy ecosystems are connected.';
+      } else if (score >= 4) {
+        message = 'Nice effort! Review the sections and activities to build on what you know.';
+      }
+      result.textContent = `Your score: ${score} out of 8. ${message}`;
+      result.hidden = false;
+    });
+  }
 </script>
 
 </body>
 </html>
-
-
-
-
-
-
